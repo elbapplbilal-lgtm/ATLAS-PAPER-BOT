@@ -1,11 +1,11 @@
 {
   "mode": "BINANCE PUBLIC DATA: PAPER ONLY",
   "starting_usdt": 5000.0,
-  "balance_usdt": 4762.98,
-  "closed_trades": 32,
-  "wins": 8,
-  "win_rate": 25.0,
+  "balance_usdt": 4805.44,
+  "closed_trades": 49,
+  "wins": 17,
+  "win_rate": 34.69,
   "open_positions": 2,
-  "scanned_closed_candles": 2748,
+  "scanned_closed_candles": 4127,
   "disclaimer": "PAPER ONLY; hypothetical fills, no funding/liquidation modeled"
 }
