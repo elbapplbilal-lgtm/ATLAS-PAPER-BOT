@@ -1,11 +1,11 @@
 # ATLAS | Hyperliquid BTC (15m)
 
-- Closed candle: **2026-12-31T18:44:59.999000+00:00**
-- Price: **$49,132.00**
-- Market trend: **BEARISH**
-- EMA9 / EMA21 / EMA50: 49275.7 / 49717.75 / 50172.89
-- RSI14: 23.92 | ATR14: $246.46
-- Prior 20-candle support / resistance: $48881.0 / $51237.0
+- Closed candle: **2027-01-01T00:14:59.999000+00:00**
+- Price: **$49,426.00**
+- Market trend: **MIXED / WAIT**
+- EMA9 / EMA21 / EMA50: 49397.33 / 49433.48 / 49708.15
+- RSI14: 47.31 | ATR14: $165.07
+- Prior 20-candle support / resistance: $49127.0 / $49720.0
 - ATLAS strategy signal (informational): **NO_SIGNAL**
 
 **READ ONLY. No orders, no API wallet, no real trading.**
